@@ -1,0 +1,30 @@
+﻿# Python environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.prof
+.env
+
+# Build and simulation outputs
+build/
+*.out
+*.vcd
+*.fst
+*.log
+
+# Compiled files
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
